@@ -1,16 +1,42 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula 1</title>
+    <title>Baskara</title>
+    <script src="java.js"></script>
+    <link rel="stylesheet" type="text/css" href="estiloo.css"/>
 </head>
 <body>
-    <header>
-        <nav>
-		<label for ="dark><img src=""></label>
-		<input type="checkbox" class="check" id="dark"/>
-	    </nav>
-    </header>
+<form> 
+  <fieldset id="titulo">
+    <h2>Calculando a formúla de bhaskara</h2>
+  </fieldset>
+    <fieldset id="Bas">
+      <p>
+      <label>Digite 3 números para calcular a fórmula de bhaskara:</label>
+      </p>
+
+      <input type ="text" id="txta" autofocus/> <h3> x² +  </h3>
+      <input type="text"id="txtb"/> <h3>x + </h3>
+      <input type="text" id="txtc"/> <h3>= 0</h3>
+      <div id="delt">
+        <h3> O valor de delta é: </h3>
+        <input type="text" disabled id="txtd"/>
+      </div>
+      <p>
+        <h3>
+            as raizes são:
+        </h3>
+      <h3> x1 = </h3>  <input type ="text"disabled id="x1"/>  <h3> x2 = </h3> <input type="text" disabled id="x2"/>
+      </p>
+      <p>
+        <input type="button" id="cal" value="Calcular" onClick="Calcular()"> <input type="reset" id="li" value="Limpar" onClick="Limpar()">
+      </p>
+
+             
+    </fieldset>
+    
+</form>
 </body>
 </html>
